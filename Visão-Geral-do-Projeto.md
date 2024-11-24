@@ -1,3 +1,0 @@
- # Visão Geral do Projeto
-
-O OnCampus se trata de um aplicativo de transporte publico, que tem como objetivo auxiliar empresas de transporte publico que transportam estudantes para a faculdade a se organizarem com o transporte de seus estudantes, assim como ajudar os estudantes a se organizarem com seu transporte para suas faculdades, podendo selecionar os dias que vai se transportar, tendo controle de horários de saída e volta do onibus, podendo acompanhar o trajeto do onibus e sua rota.
