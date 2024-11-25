@@ -1,4 +1,5 @@
-3.1 Cadastro de usuário.
+# Funcionalidades do Software
+## 3.1 Cadastro de usuário.
 
 Ator Principal: Usuário
 Descrição: O cliente pode criar uma conta fornecendo nome, email e senha.
@@ -13,7 +14,7 @@ Fluxo Principal:
 Fluxo Alternativo:
 - Se o email já estiver em uso, o sistema notifica o cliente e solicita a correção.
 
-3.2 Login de Usuário
+## 3.2 Login de Usuário
 
 Ator Principal: Cliente
 Descrição: O cliente pode fazer login usando seu email e senha cadastrados.
@@ -27,7 +28,7 @@ Fluxo Principal:
 Fluxo Alternativo:
 - Se as credenciais estiverem incorretas, o sistema notifica o cliente e solicita a correção.
 
-3.3 : Inicio de corrida
+## 3.3 : Inicio de corrida
 
 Ator Principal: Usuário Motorista
 Descrição: O usuário motorista poderá iniciar a corrida até a faculdade
@@ -43,7 +44,7 @@ Fluxo Principal:
 Fluxo Alternativo:
 - Se já foi iniciada uma corrida ou a corrida anterior não foi finalizada, o sistema não permite o motorista de iniciar a corrida atual.
 
-3.4 Navegação pelo Menu principal
+## 3.4 Navegação pelo Menu principal
 
 Ator Principal: Usuário estudante
 Descrição: O estudante pode navegar pelo menu principal.
@@ -55,7 +56,7 @@ Fluxo Principal:
 - O estudante visualiza um botão para acessar a votação do dia
 - O estudante pode conferir suas ultimas notificações.
 
-3.5 : Localização
+## 3.5 : Localização
 
 Ator Principal: Usuário Estudante
 Descrição: O estudante pode conferir a localização no mapa em tempo real
@@ -68,7 +69,7 @@ Fluxo Principal:
 - O estudante pode vizualizar o destino final e a kilometragem total
 - O estudante pode ver o horário de saída e o horário de retorno.
 
-3.6 Votação
+## 3.6 Votação
 
 Ator Principal: Usuário Estudante
 Descrição: O estudante tem acesso a tela de votação do dia
@@ -83,7 +84,7 @@ Fluxo Principal:
 Fluxo Alternativo:
 O usuário ja votou, então pode mudar seu voto se ainda estiver dentro do tempo restante para votar.
 
-3.7 Tela de configurações
+## 3.7 Tela de configurações
 
 Ator Principal: Usuário
 Descrição: O usuário pode acessar a tela de configurações
@@ -91,7 +92,7 @@ Descrição: O usuário pode acessar a tela de configurações
 Fluxo Principal:
 O Usuário visualiza uma caixa com titulo configurações e Ajustes.
 
-3.8 Tela "Financeiro"
+## 3.8 Tela "Financeiro"
 
 Ator Principal: Usuário Estudante
 Descrição: O estudante tem acesso a tela de de informações financeiras
@@ -108,7 +109,7 @@ Fluxo Principal:
 - O sistema notifica o estudante que sua fatura foi paga
 - O sistema atualiza a caixa de que informa a fatura em aberto para a próxima fatura
 
-3.9 Tela de notificações
+## 3.9 Tela de notificações
 
 Ator Principal: Usuário
 Descrição: O usuário pode visualizar suas notificações
