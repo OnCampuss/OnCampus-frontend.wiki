@@ -1,6 +1,6 @@
 # Glossário e Definições
 
-Aqui estão as definições dos termos técnicos e acrônimos usados no contexto do projeto *OnCampus*, que envolve APIs, integrações, e outras funcionalidades do sistema.
+Termos técnicos e acrônimos usados no contexto do projeto *OnCampus*, que envolve APIs, integrações, e outras funcionalidades do sistema.
 
  ## Termos Técnicos
 
