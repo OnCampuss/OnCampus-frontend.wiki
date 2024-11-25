@@ -1,5 +1,5 @@
 # APIs e Integrações
-## Lista de Endpoints
+## Lista de Endpoints:
 /hello - Teste da aplicação
 Método: GET
 Descrição: Endpoint para testar se a aplicação está rodando corretamente.
